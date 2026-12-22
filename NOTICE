@@ -1,0 +1,24 @@
+NOTICE — garden-freecad-adapter
+
+This repository absorbs functionality from:
+
+  neka-nat/freecad-mcp
+  Copyright (c) 2025 Shirokuma (k tanaka)
+  Licensed under the MIT License
+  https://github.com/neka-nat/freecad-mcp
+  State at absorption: main branch, last pushed 2026-12-14, 3,833 stars (observed 2026-12-22)
+
+Vendored components (verbatim, unmodified):
+  vendor/addon/  <- upstream addon/FreeCADMCP/ (rpc_server, access_policy, ip_filter,
+                    script_transaction, fem_executor, fem_loads, view_manager,
+                    spatial comments, screencopy, task_history, etc., 54 files)
+
+Derived components (mechanical extraction, not translation):
+  tools/toolmap.py <- AST-extracted tool surface of upstream src/freecad_mcp/server.py
+                      (23 tools; mutating classification per docs/ABSORPTION.md)
+
+Original components (this repository):
+  tools/contracts.py, tools/bridge.py, tools/server_stdio.py, docs/*
+
+The MIT License permits this absorption provided attribution is retained; this
+file, LICENSE, and README carry that attribution.
