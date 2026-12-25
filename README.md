@@ -1,5 +1,9 @@
 # garden-freecad-adapter
 
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-24 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-freecad-adapter/commits/main) · **工程枢纽与生态**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 **吸收（swallow）自 [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)（MIT, © 2025 Shirokuma）** 的完整能力面，套上本生态的适配器契约与证据纪律。零第三方依赖（Python ≥3.10, stdlib only）。
 
 ## 与上游的关系
